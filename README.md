@@ -29,6 +29,7 @@ This repository is a collection of useful AI-powered websites that help students
 3. "ElevenLabs" (https://elevenlabs.io/) – AI voice generation.
 4. "HeyGen" (https://www.heygen.com/) – AI avatar videos.
 5. "Predis.ai" (https://predis.ai/) – Social media content creation.
+6. "Sofia" (https://www.sofia-post.com/en) – Draft social captions from WhatsApp photos and schedule posts.
 
 🖼️ AI Tools for Image Editing
 
